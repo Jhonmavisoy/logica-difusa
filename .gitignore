@@ -1,0 +1,16 @@
+# Entornos virtuales
+env/
+venv/
+.venv/
+
+# Secretos
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Sistema
+.DS_Store
+Thumbs.db
